@@ -1,0 +1,23 @@
+# Datasets e imagens pesadas (ajuste para o nome exato da sua pasta)
+dataset/
+datasets/
+data/
+images/
+
+# Pesos de modelos e arquivos compactados
+*.pt
+*.pth
+*.h5
+*.keras
+*.onnx
+*.zip
+*.tar.gz
+
+# Ambientes virtuais e cache do Python
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+pibic_2/
