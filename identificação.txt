@@ -1,0 +1,10 @@
+leaf doctor
+
+agentes abioticos 
+quanto mais amarelado for a area total da folha mais severo independente da necroze ou perfuração, mas se ela tiver muito amarelada e possuir esses danos mais severa ela sera.
+
+agentes bioticos
+quanto mas danos tiver cobrindo a area total da folha mas severo vai ser.
+
+pragas
+quanto mas danos tiver cobrindo a area total da folha mas severo vai ser.

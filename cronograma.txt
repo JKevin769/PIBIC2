@@ -1,0 +1,9 @@
+datasete 500 imagens por classe
+treinar com 500 imagens
+curadoria
+alimenta o dataset com mas 100 img por classe
+curadoria
+alimenta o dataset com mas 100 img por classe
+curadoria
+comparação do yolo26 com eficenete6
+relatorio
